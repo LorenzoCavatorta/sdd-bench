@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>SDD learning feeds</title>
+    <dateCreated>Mon, 28 Dec 2026 12:00:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="SDD - People" title="SDD - People">
+      <outline type="rss" text="Matt Wynne" title="Matt Wynne" xmlUrl="https://mattwynne.net/feed" htmlUrl="https://mattwynne.net/"/>
+      <outline type="rss" text="Liz Keogh" title="Liz Keogh" xmlUrl="https://lizkeogh.com/feed/" htmlUrl="https://lizkeogh.com/"/>
+      <outline type="rss" text="Kent Beck - Tidy First?" title="Kent Beck - Tidy First?" xmlUrl="https://newsletter.kentbeck.com/feed" htmlUrl="https://newsletter.kentbeck.com/"/>
+      <outline type="rss" text="martinfowler.com (incl. Birgitta Böckeler)" title="martinfowler.com (incl. Birgitta Böckeler)" xmlUrl="https://martinfowler.com/feed.atom" htmlUrl="https://martinfowler.com/"/>
+      <outline type="rss" text="Gojko Adzic" title="Gojko Adzic" xmlUrl="https://gojko.net/feed.xml" htmlUrl="https://gojko.net/"/>
+    </outline>
+    <outline text="SDD - Tool releases" title="SDD - Tool releases">
+      <outline type="rss" text="OpenSpec releases" title="OpenSpec releases" xmlUrl="https://github.com/Fission-AI/OpenSpec/releases.atom" htmlUrl="https://github.com/Fission-AI/OpenSpec/releases"/>
+      <outline type="rss" text="Spec Kit releases" title="Spec Kit releases" xmlUrl="https://github.com/github/spec-kit/releases.atom" htmlUrl="https://github.com/github/spec-kit/releases"/>
+      <outline type="rss" text="BMAD Method releases" title="BMAD Method releases" xmlUrl="https://github.com/bmad-code-org/BMAD-METHOD/releases.atom" htmlUrl="https://github.com/bmad-code-org/BMAD-METHOD/releases"/>
+      <outline type="rss" text="Kiro changelog" title="Kiro changelog" xmlUrl="https://kiro.dev/changelog/feed.atom" htmlUrl="https://kiro.dev/changelog/"/>
+    </outline>
+    <outline text="SDD - Watch list" title="SDD - Watch list">
+      <outline type="rss" text="Matt Wynne skills (commits)" title="Matt Wynne skills (commits)" xmlUrl="https://github.com/mattwynne/skills/commits/main.atom" htmlUrl="https://github.com/mattwynne/skills"/>
+      <outline type="rss" text="Tessl blog" title="Tessl blog" xmlUrl="https://tessl.io/blog/rss.xml" htmlUrl="https://tessl.io/blog"/>
+      <outline type="rss" text="Kiro blog" title="Kiro blog" xmlUrl="https://kiro.dev/blog/feed.atom" htmlUrl="https://kiro.dev/blog/"/>
+    </outline>
+  </body>
+</opml>

@@ -47,6 +47,8 @@ _2026-12-28._ Sources: a research agent, plus my own checks of the Tessl blog, t
 
 ## 5. What this means for the OpenSpec trial (idea to test)
 
+(This is essentially BDD / Specification by Example. See [sdd-and-bdd.md](sdd-and-bdd.md) for the lessons from BDD.)
+
 - OpenSpec requirements come with WHEN/THEN scenarios, and each scenario maps naturally to a test.
 - Rule to try: **every scenario in `openspec/specs/` has at least one automated test that names it.**
 - If the rule holds, the living spec stops being just documentation and becomes something you can check. That's one step closer to spec-as-source without depending on any tool.
