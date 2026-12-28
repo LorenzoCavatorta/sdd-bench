@@ -45,6 +45,7 @@ The idea in [spec-as-source.md](spec-as-source.md) §5 ("every spec scenario has
 - **Community attempts:**
   - `bddfirst` (github.com/cuikexi/bddfirst) compiles Gherkin into tests next to OpenSpec. It has 1 star and no activity since Aug 2026.
   - A custom schema that generated `.feature` files broke the OpenSpec CLI (reported in #508).
+- `givn` (github.com/buster/givn, "strict, Gherkin-based TDD for AI coding agents"): 3 stars, active 2026-12-28. Its author on HN: "openspec specs are almost BDD scenarios, they are not executed to prove a connection between specs and code." The quote comes from the agent and I didn't check it; the repo itself I did check.
 
 **Spec Kit** (community extensions):
 - `spec-kit-bdd` (Rubén Soler, github.com/RSginer/spec-kit-bdd):
